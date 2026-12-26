@@ -13,3 +13,6 @@ Una aplicaci√≥n web de Streamlit para procesar fotos provenientes de un espectr√
 
 ## Enlace Web
 Prueba la app en [Procesador de espectros web app](https://procesadordeespectros-zwxhms8dk7augmt7tbkm2u.streamlit.app/)
+
+## Ejemplo de uso - Vista de la Web
+![Alt text](https://github.com/anappp15/ProcesadorDeEspectros/blob/e09527a578720471c04fdd7adbe87c55469fb9fb/web%20view%20with%20example%20image.jpg)
